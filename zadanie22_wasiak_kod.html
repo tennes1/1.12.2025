@@ -1,0 +1,56 @@
+<html>
+<head>
+<title>KOD – Zadanie 16 Wasiak</title> 
+</head>
+<body>
+
+<h2>KOD zadania 16</h2>
+
+<textarea cols="120" rows="40">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zadanie22 Wasiak</title>
+    <script>
+        function Pole_Wasiak(a_Wasiak, b_Wasiak) {
+            return a_Wasiak * b_Wasiak;
+        }
+
+        function obwod_Wasiak(a_Wasiak, b_Wasiak) {
+            return 2 * (a_Wasiak + b_Wasiak);
+        }
+
+        function licz() {
+            let a_Wasiak = parseFloat(document.getElementById("a_dana_Wasiak").value);
+            let b_Wasiak = parseFloat(document.getElementById("b_dana_Wasiak").value);
+
+            let pole = Pole_Wasiak(a_Wasiak, b_Wasiak);
+            let obw = obwod_Wasiak(a_Wasiak, b_Wasiak);
+
+
+            document.getElementById("wyprowadz_pole_Wasiak").value = pole;
+            document.getElementById("wyprowadz_obwod_Wasiak").value = obw;
+        }
+    </script>
+</head>
+<body>
+<h2>Oblicz pole i obwód prostokąta</h2>
+
+<form>
+    <label>Długość a:</label>
+    <input type="number" id="a_dana_Wasiak" step="any"><br><br>
+
+    <label>Długość b:</label>
+    <input type="number" id="b_dana_Wasiak" step="any"><br><br>
+
+    <input type="button" value="Oblicz" onclick="licz()"><br><br>
+
+    <label>Pole:</label>
+    <input type="text" id="wyprowadz_pole_Wasiak" readonly><br><br>
+
+    <label>Obwód:</label>
+    <input type="text" id="wyprowadz_obwod_Wasiak" readonly><br>
+</form>
+</body>
+</html>
+</textarea>

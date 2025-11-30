@@ -1,0 +1,34 @@
+<html>
+<head>
+<title>KOD – Zadanie 15 Wasiak</title> 
+</head>
+<body>
+
+<h2>KOD zadania 15</h2>
+
+<textarea cols="120" rows="40">
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+</head>
+<body>
+<div style="color: blue; font-size: 40px;">
+<script language="JavaScript">
+   var m_bil = prompt("Podaj m (mianownik ułamka 1/m):", "7");
+   var a = parseFloat(m_bil);
+   if (isNaN(a) || a <= 0) {
+       document.write("Podano niepoprawną wartość m!");
+   } else {
+       var b = 2 * a;
+       document.write("Rozkład ułamka na dwa takie same ułamki:<br><br>");
+       document.write("1/" + a + " = 1/" + b + " + 1/" + b + "<br>");
+   }
+</script>
+</div>
+</body>
+</html>
+</textarea>
+
+</body>
+</html>

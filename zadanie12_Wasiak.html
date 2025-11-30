@@ -1,0 +1,26 @@
+<html>
+ <body>
+ <div style="color:green;font-size:33px;">
+    <script language="JavaScript">
+    var D1_wasi=prompt("Nimerdniamiesiaca=",""); 
+    var D2_wasi=prompt("NumerdniaMiesiaca=","");
+    var G1_wasi=prompt("Godzina1=","");
+    var G2_wasi=prompt("Godzina2=","");
+    var sekund;
+    var a=parseFloat(D1_wasi); 
+     var b=parseFloat(D2_wasi); 
+     var c=parseFloat(G1_wasi);
+     var d=parseFloat(G2_wasi);
+    sekund=(a-b)*24*60*60 + (c-d)*60*60;
+
+     document.write("Ilość sekund między dniami "+a+" i "+b+" i godzinami "+c+" i "+d+" = "+sekund+" sekund <br>");
+    function okno_zamknij_bilyi()
+    {
+    window.close()
+    }
+    </script>
+ </div>
+ <input type="button" value="zamknij okno" onclick="okno_zamknij_bilyi()"/>
+ </body>
+</html>
+

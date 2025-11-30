@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Zadanie 20 - Obliczanie długości boków trójkąta</title>
+</head>
+<body>
+    <h1>Zadanie 20: Obliczanie długości boków trójkąta</h1>
+    <p>Wprowadź współrzędne trzech punktów nie współliniowych, które tworzą trójkąt:</p>
+    
+    <form id="form">
+        <label for="xa_Wasi">xa_Wasi (punkt A, x):</label>
+        <input type="text" id="xa_Wasi" required><br><br>
+        
+        <label for="ya_Wasi">ya_Wasi (punkt A, y):</label>
+        <input type="text" id="ya_Wasi" required><br><br>
+        
+        <label for="xb_Wasi">xb_Wasi (punkt B, x):</label>
+        <input type="text" id="xb_Wasi" required><br><br>
+        
+        <label for="yb_Wasi">yb_Wasi (punkt B, y):</label>
+        <input type="text" id="yb_Wasi" required><br><br>
+        
+        <label for="xc_Wasi">xc_Wasi (punkt C, x):</label>
+        <input type="text" id="xc_Wasi" required><br><br>
+        
+        <label for="yc_Wasi">yc_Wasi (punkt C, y):</label>
+        <input type="text" id="yc_Wasi" required><br><br>
+        
+        <button type="button" onclick="oblicz()">Oblicz długości boków</button>
+    </form>
+    
+    <div id="wynik"></div>
+    
+    <script>
+        function AB_kry() {
+            var xa = parseFloat(document.getElementById('xa_Wasi').value);
+            var ya = parseFloat(document.getElementById('ya_Wasi').value);
+            var xb = parseFloat(document.getElementById('xb_Wasi').value);
+            var yb = parseFloat(document.getElementById('yb_Wasi').value);
+            if (isNaN(xa) || isNaN(ya) || isNaN(xb) || isNaN(yb)) {
+                alert("Wprowadź poprawne liczby dla punktów A i B!");
+                return null;
+            }
+            var dx = xb - xa;
+            var dy = yb - ya;
+            return Math.sqrt(Math.pow(dx, 2) + Math.pow(dy, 2));
+        }
+        
+        function BC_kry() {
+            var xb = parseFloat(document.getElementById('xb_Wasi').value);
+            var yb = parseFloat(document.getElementById('yb_Wasi').value);
+            var xc = parseFloat(document.getElementById('xc_Wasi').value);
+            var yc = parseFloat(document.getElementById('yc_Wasi').value);
+            if (isNaN(xb) || isNaN(yb) || isNaN(xc) || isNaN(yc)) {
+                alert("Wprowadź poprawne liczby dla punktów B i C!");
+                return null;
+            }
+            var dx = xc - xb;
+            var dy = yc - yb;
+            return Math.sqrt(Math.pow(dx, 2) + Math.pow(dy, 2));
+        }
+        
+        function AC_kry() {
+            var xa = parseFloat(document.getElementById('xa_Wasi').value);
+            var ya = parseFloat(document.getElementById('ya_Wasi').value);
+            var xc = parseFloat(document.getElementById('xc_Wasi').value);
+            var yc = parseFloat(document.getElementById('yc_Wasi').value);
+            if (isNaN(xa) || isNaN(ya) || isNaN(xc) || isNaN(yc)) {
+                alert("Wprowadź poprawne liczby dla punktów A i C!");
+                return null;
+            }
+            var dx = xc - xa;
+            var dy = yc - ya;
+            return Math.sqrt(Math.pow(dx, 2) + Math.pow(dy, 2));
+        }
+        
+        function oblicz() {
+            var ab = AB_kry();
+            var bc = BC_kry();
+            var ac = AC_kry();
+            if (ab !== null && bc !== null && ac !== null) {
+                document.getElementById('wynik').innerHTML = 
+                    "Długość boku AB: " + ab.toFixed(2) + "<br>" +
+                    "Długość boku BC: " + bc.toFixed(2) + "<br>" +
+                    "Długość boku AC: " + ac.toFixed(2);
+            }
+        }
+    </script>
+</body>
+</html>

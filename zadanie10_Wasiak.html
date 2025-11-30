@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Proste obliczenia</title>
+</head>
+<body>
+<div style="color: green; font-size: 57px;">
+<script>
+     // Wczytanie dni (program nie sprawdza poprawności danych)
+     var liczba1 = prompt("D1_Wasi = ", "");
+     var liczba2 = prompt("D2_Wasi = ", "");
+     var a = parseInt(liczba1);
+     var b = parseInt(liczba2);
+     var roznica_dni = Math.abs(a - b);
+     var sekundy = roznica_dni * 24 * 60 * 60;
+     document.write("Między dniami " + a + " i " + b + " minęło: " + sekundy + " sekund");
+</script>
+</div>
+</body>
+</html>

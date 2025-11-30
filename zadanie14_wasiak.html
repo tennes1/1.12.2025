@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+</head>
+<body>
+<div style="color: green; font-size: 40px;">
+<script language="JavaScript">
+   var m_bil = prompt("Podaj m (mianownik ułamka 1/m):", "5");
+   var a = parseFloat(m_bil);
+   if (isNaN(a) || a <= 0) {
+       document.write("Podano niepoprawną wartość m!");
+   } else {
+       var b = a + 1;
+       var c = a * (a + 1);
+       var d = a * (a + 1) * (a + 1);
+       document.write("Rozkład ułamka egipskiego:<br><br>");
+       document.write("1/" + a + " = 1/" + b + " + 1/" + c + " + 1/" + d + "<br>");
+   }
+</script>
+</div>
+</body>
+</html>

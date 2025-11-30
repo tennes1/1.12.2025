@@ -1,0 +1,28 @@
+<html> 
+ <head> 
+  <title> Igor Wasiak 3F</title>
+  <meta charset="UTF-8"> 
+  <link rel="stylesheet" href="styl.css"> 
+ </head> 
+<body> 
+ <script type="text/javascript"> 
+  function pole_Wasiak() 
+   { 
+ var a= parseFloat(document.getElementById('dlugosc').value); 
+ var b= a*a; 
+        document.getElementById("Igor").innerHTML ="Pole kwadratu= "+b.toFixed(2)+" cm^2";  
+   } 
+  function obwod_Wasiak() 
+   { 
+ var a= parseFloat(document.getElementById('dlugosc').value); 
+ var b= 4*a; 
+        document.getElementById("Igor").innerHTML ="Obwód kwadratu= "+b.toFixed(2)+" cm";  
+   } 
+ </script> 
+  <h1>Wszystko o KWADRACIE</h1><br><br> 
+  Podaj długość boku: <input type="text" id="dlugosc" value="podaj długość"> cm<br><br><br> 
+  <input type="button" name="pole_Wasiak" value="Oblicz pole" Onclick="pole_Wasiak()"><br><br> 
+  <input type="button" name="obwod_Wasiak" value="Oblicz obwod" Onclick="obwod_Wasiak()"><br><br> 
+  <div  style="color:rgb(63, 10, 66);font-size:50px;"id="Igor"></div> 
+</body> 
+</html>

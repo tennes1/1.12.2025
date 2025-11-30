@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Rozwinięcie (a + b)^3</title>
+</head>
+<body style="color:darkblue; font-size:150%; font-family:sans-serif;">
+<h2>Oblicz rozwinięcie (a + b)<sup>3</sup></h2>
+<script>
+   var D1 = prompt("Podaj wartość a:");
+   var D2 = prompt("Podaj wartość b:");
+   var a = parseFloat(D1);
+   var b = parseFloat(D2);
+   var c = a * a * a;
+   var d = 3 * a * a * b;
+   var e = 3 * a * b * b;
+   var f = b * b * b;
+   var wynik = c + d + e + f;
+   document.write("(" + a + " + " + b + ")³ = "+ a + "³ + 3·(" + a + "²)·(" + b + ") + 3·(" + a + ")·(" + b + "²) + " + b + "³ = "+ wynik);
+</script>
+</body>
+</html>
